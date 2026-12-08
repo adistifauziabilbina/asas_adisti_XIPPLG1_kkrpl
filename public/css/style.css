@@ -1,0 +1,565 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.btn-logout {
+    background-color: #e98f83;
+    color: white;
+    border: none;
+    padding: 8px 17px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background-color: #d87568;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffefa;
+    color: #29352e;
+    font-size: 12px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 64px;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 28px;
+    height: 32px;
+    background: #168e8d;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.brand h3 {
+    font-size: 10px;
+}
+
+.brand p {
+    font-size: 8px;
+    color: #77837c;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29352e;
+    font-size: 9px;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+nav a.active {
+    background: #91c6a2;
+    color: white;
+    box-shadow: 0 2px 6px #c6dfcc;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard {
+    width: 92%;
+    max-width: 1120px;
+    margin: auto;
+    padding-top: 22px;
+}
+
+.judul {
+    font-size: 16px;
+    margin-bottom: 19px;
+}
+
+.judul span {
+    color: #438b67;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 18px;
+    background: #dff5e6;
+    border: 1px solid #d0ebd8;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px #0000000c;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-content h3 {
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.hero-content p {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #5e6b62;
+}
+
+.tombol {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-merah,
+.btn-putih {
+    text-decoration: none;
+    padding: 8px 11px;
+    border-radius: 16px;
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.btn-merah {
+    background: #eb9b8d;
+    color: white;
+}
+
+.btn-putih {
+    background: white;
+    color: #526258;
+}
+
+/* KOMPETENSI */
+
+.kompetensi {
+    background: #f8f1df;
+    border: 1px solid #eee5d4;
+    border-radius: 10px;
+    padding: 13px;
+}
+
+.kompetensi h4 {
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.kompetensi-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.item {
+    height: 76px;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.item span {
+    font-size: 23px;
+}
+
+.item b {
+    font-size: 9px;
+}
+
+.web {
+    background: #d5efdc;
+}
+
+.mobile {
+    background: #dce8ff;
+}
+
+.game {
+    background: #f5c8c1;
+}
+
+.keterangan {
+    background: white;
+    text-align: center;
+    border-radius: 8px;
+    padding: 8px;
+    margin: 10px auto 0;
+    max-width: 270px;
+    font-size: 8px;
+}
+
+/* FASILITAS */
+
+.judul-fasilitas {
+    font-size: 15px;
+    margin: 18px 0 11px;
+}
+
+.fasilitas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.kartu-fasilitas {
+    background: #f8f1df;
+    border: 1px solid #eee6d6;
+    border-radius: 10px;
+    min-height: 82px;
+    padding: 11px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 2px 5px #0000000b;
+}
+
+.ikon {
+    font-size: 23px;
+}
+
+.kartu-fasilitas small {
+    display: block;
+    color: #9b8d70;
+    font-size: 8px;
+}
+
+.kartu-fasilitas h4 {
+    font-size: 9px;
+    margin: 2px 0;
+}
+
+.kartu-fasilitas p {
+    font-size: 8px;
+    color: #7b867e;
+    line-height: 1.4;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #e8e8e3;
+    text-align: right;
+    margin-top: 35px;
+    padding: 12px 0;
+    font-size: 8px;
+    color: #929c95;
+}
+
+footer b {
+    color: #4a805e;
+}
+
+/* =========================
+   DATA GURU
+========================= */
+
+.guru-page {
+    width: 92%;
+    max-width: 900px;
+    margin: auto;
+    padding-top: 65px;
+}
+
+.judul-guru {
+    max-width: 700px;
+    margin: 0 auto 85px;
+    padding: 18px 24px;
+    background: #f8f1df;
+    border: 1px solid #e2d9c8;
+    border-radius: 16px;
+    box-shadow: 0 3px 7px #00000012;
+}
+
+.judul-guru p {
+    font-size: 10px;
+    color: #84968b;
+}
+
+.judul-guru h2 {
+    font-size: 19px;
+    color: #62665f;
+}
+
+.tabel-container {
+    max-width: 700px;
+    margin: auto;
+    border: 1px solid #d9dbd5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px #0000000b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+thead {
+    background: #d9f4e2;
+}
+
+th {
+    text-align: left;
+    padding: 12px 13px;
+    font-size: 9px;
+}
+
+td {
+    height: 49px;
+    padding: 7px 13px;
+    border-top: 1px solid #e5e6e1;
+    font-size: 9px;
+}
+
+td:nth-child(3) {
+    color: #4c936b;
+}
+
+.guru {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.guru img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* =========================
+   ABOUT / PROFIL
+========================= */
+
+.about-page {
+    width: 92%;
+    max-width: 900px;
+    margin: auto;
+    padding-top: 65px;
+}
+
+.profil-card {
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 36% 64%;
+    min-height: 330px;
+    border: 1px solid #e2e4de;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px #00000012;
+    background: white;
+}
+
+/* BAGIAN KIRI */
+
+.profil-kiri {
+    background: #d9f4e2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 22px;
+}
+
+.foto-profil {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    background: #a9d8b9;
+    border: 6px solid #c1e6cb;
+    display: grid;
+    place-items: center;
+    font-size: 39px;
+}
+
+.label-student {
+    font-size: 8px;
+    background: white;
+    border-radius: 20px;
+    padding: 6px 16px;
+    margin: 10px 0;
+    color: #587461;
+}
+
+.profil-kiri h3 {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.profil-kiri p {
+    font-size: 9px;
+    color: #59725f;
+    margin: 2px;
+}
+
+.email {
+    background: white;
+    border-radius: 8px;
+    padding: 9px 10px;
+    margin-top: 35px;
+    font-size: 8px;
+    box-shadow: 0 2px 5px #00000012;
+}
+
+/* BAGIAN KANAN */
+
+.profil-kanan {
+    padding: 24px 21px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.subjudul {
+    font-size: 10px;
+    color: #829188;
+}
+
+.profil-kanan h2 {
+    font-size: 15px;
+    margin: 7px 0;
+}
+
+.deskripsi {
+    font-size: 8px;
+    line-height: 1.6;
+    color: #5f7466;
+    margin-bottom: 14px;
+}
+
+/* BIODATA */
+
+.biodata {
+    border: 1px solid #deded9;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fafafa;
+}
+
+.baris {
+    display: grid;
+    grid-template-columns: 36% 64%;
+    gap: 8px;
+    padding: 9px 10px;
+    border-bottom: 1px solid #e5e5e1;
+    font-size: 8px;
+}
+
+.baris:last-child {
+    border-bottom: none;
+}
+
+.baris span {
+    color: #89938c;
+}
+
+.baris b {
+    text-align: right;
+    font-size: 8px;
+}
+
+.tahapan b {
+    text-align: left;
+    line-height: 1.5;
+}
+
+/* =========================
+   RESPONSIVE / HP
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        height: auto;
+        padding: 12px 4%;
+        flex-wrap: wrap;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 2px;
+    }
+
+    nav a {
+        padding: 8px 9px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .fasilitas {
+        grid-template-columns: 1fr;
+    }
+
+    .guru-page,
+    .about-page {
+        padding-top: 25px;
+    }
+
+    .judul-guru {
+        margin-bottom: 28px;
+    }
+
+    .tabel-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 560px;
+    }
+
+    .profil-card {
+        grid-template-columns: 1fr;
+    }
+
+    .profil-kanan {
+        padding: 20px 16px;
+    }
+
+    .email {
+        margin-top: 18px;
+    }
+}
